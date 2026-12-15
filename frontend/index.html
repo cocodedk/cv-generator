@@ -6,22 +6,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Create professional CVs and resumes with AI-powered assistance. Generate DOCX, HTML, and print-ready formats with multiple themes and layouts." />
+    <meta name="description" content="Open-source CV generator with optional AI drafting. Browse sample CV designs here, or run your own copy to create CVs as Word (DOCX) or print-ready files." />
     <meta name="keywords" content="CV generator, resume builder, CV creator, professional CV, resume maker, DOCX generator" />
     <meta name="author" content="Babak Bandpey" />
     <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://cv.cocode.dk/" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="CV Generator - Professional Resume Builder" />
-    <meta property="og:description" content="Create professional CVs and resumes with AI-powered assistance. Multiple themes and export formats." />
+    <meta property="og:description" content="Open-source CV generator with optional AI drafting. Browse sample CV designs here, or run your own copy to create your own." />
     <meta property="og:image" content="https://cv.cocode.dk/og-image.png" />
     <meta property="og:url" content="https://cv.cocode.dk/" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="CV Generator - Professional Resume Builder" />
-    <meta name="twitter:description" content="Create professional CVs and resumes with AI-powered assistance." />
+    <meta name="twitter:description" content="Open-source CV generator with optional AI drafting. Browse sample CV designs here." />
     <meta name="twitter:image" content="https://cv.cocode.dk/twitter-image.png" />
 
     <!-- Structured Data -->
@@ -30,7 +31,7 @@
       "@context": "https://schema.org",
       "@type": "WebApplication",
       "name": "CV Generator",
-      "description": "Create professional CVs and resumes with AI-powered assistance",
+      "description": "Open-source CV generator with optional AI drafting. Browse sample CV designs, or run your own copy to create CVs.",
       "url": "https://cv.cocode.dk/",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
@@ -53,6 +54,41 @@
       <a href="https://cocode.dk">cocode.dk</a>
     </cocode-head>
     <div id="root"></div>
+    <!-- Static text in plain HTML: readable without JavaScript and by search engines. Styled by .about-cv in index.css. -->
+    <section class="about-cv" aria-labelledby="about-cv-heading">
+      <h2 id="about-cv-heading">What CV Generator does</h2>
+      <p>
+        CV Generator helps you write your CV once and turn it into a tidy document. You save your
+        details in one profile, choose a design, and download the result as a Word file (DOCX) or as
+        a print-ready page that you can save as PDF. It is free and open source.
+      </p>
+      <h3>How to use it</h3>
+      <ol>
+        <li>
+          Save your profile: contact details, work experience, education and skills. You enter them
+          once and reuse them for every CV.
+        </li>
+        <li>
+          Optional: paste a job description and let the AI assistant draft a CV for that job. It
+          uses only facts from your profile and asks you about anything that is missing. The
+          assistant stays off until the person running the app connects an AI service.
+        </li>
+        <li>Choose a theme, such as modern, elegant, minimal or creative. The samples on this page show how they look.</li>
+        <li>Download the CV as a Word file, or open the print view and save it as PDF.</li>
+      </ol>
+      <p>
+        This page is a showcase: it shows sample CVs in several designs, which you can preview and
+        download as PDF. To create and save your own CVs, you need your own copy of the app, which
+        runs on your computer with Docker. The setup steps are in the
+        <a href="https://github.com/cocodedk/cv-generator#readme">README on GitHub</a>.
+      </p>
+      <h3>Who made it</h3>
+      <p>
+        CV Generator is made by Babak Bandpey at <a href="https://cocode.dk">cocode.dk</a>. The
+        source code is on <a href="https://github.com/cocodedk/cv-generator">GitHub</a> under the
+        MIT license, so you may use and change it freely.
+      </p>
+    </section>
     <cocode-foot repo="cocodedk/cv-generator">
       <a href="https://cocode.dk">cocode.dk</a>
     </cocode-foot>
