@@ -51,6 +51,37 @@ html.dark cocode-foot {
   }
 }
 
+/* Static about text from index.html, outside #root so it shows without JavaScript.
+   Same column and gutters as <main> in App.tsx; light and dark colours match the app. */
+.about-cv {
+  @apply mx-auto max-w-7xl px-4 py-8 text-gray-600 sm:px-6 lg:px-8 dark:text-gray-400;
+}
+
+.about-cv h2 {
+  @apply mb-3 text-2xl font-bold text-gray-900 dark:text-gray-100;
+}
+
+.about-cv h3 {
+  @apply mb-2 mt-6 text-lg font-semibold text-gray-900 dark:text-gray-100;
+}
+
+.about-cv p {
+  @apply max-w-3xl;
+}
+
+.about-cv ol {
+  @apply max-w-3xl list-decimal space-y-1 pl-5;
+}
+
+.about-cv p + p,
+.about-cv ol + p {
+  @apply mt-4;
+}
+
+.about-cv a {
+  @apply text-blue-600 underline dark:text-blue-400;
+}
+
 /* Rich text editor content (TipTap). */
 .ql-editor ul {
   list-style: disc;
